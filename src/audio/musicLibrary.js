@@ -1,0 +1,103 @@
+/**
+ * Explicit manifest mapping the six built-in tracks in public/music/audio/
+ * to their verified 1:1 covers in public/music/covers/.
+ * Note: filenames on disk contain a space before the extension; encodeURI preserves exact paths.
+ */
+export const MUSIC_LIBRARY = [
+  {
+    id: '01-jump',
+    name: 'JUMP',
+    artist: 'BLACKPINK',
+    album: null,
+    audioSrc: encodeURI('/music/audio/01-jump .mp3'),
+    coverSrc: encodeURI('/music/covers/01-jump-cover .png'),
+    defaultPalette: {
+      dominant: '#cf748c',
+      secondary: '#5c2839',
+      accent: '#eb9bb0',
+      darkBg: '#0c0609',
+      highlight: '#f7d0da',
+      temperature: 'warm',
+    },
+  },
+  {
+    id: '02-the-moon',
+    name: 'THE MOON',
+    artist: 'BABYMONSTER',
+    album: null,
+    audioSrc: encodeURI('/music/audio/02-the-moon .mp3'),
+    coverSrc: encodeURI('/music/covers/02-the-moon-cover .png'),
+    defaultPalette: {
+      dominant: '#a81c22',
+      secondary: '#4a0d12',
+      accent: '#dc4549',
+      darkBg: '#0d0405',
+      highlight: '#f3a4a6',
+      temperature: 'warm',
+    },
+  },
+  {
+    id: '03-winter-bear',
+    name: 'Winter Bear',
+    artist: 'V',
+    album: null,
+    audioSrc: encodeURI('/music/audio/03-winter-bear .mp3'),
+    coverSrc: encodeURI('/music/covers/03-winter-bear-cover .png'),
+    defaultPalette: {
+      dominant: '#4c7a45',
+      secondary: '#263d28',
+      accent: '#82b378',
+      darkBg: '#060a06',
+      highlight: '#cde0c9',
+      temperature: 'cool',
+    },
+  },
+  {
+    id: '04-viva-la-vida',
+    name: 'Viva La Vida',
+    artist: 'ROSÉ (cover)',
+    album: null,
+    audioSrc: encodeURI('/music/audio/04-viva-la-vida .mp3'),
+    coverSrc: encodeURI('/music/covers/04-viva-la-vida-cover .png'),
+    defaultPalette: {
+      dominant: '#a45638',
+      secondary: '#4f4634',
+      accent: '#d89b5a',
+      darkBg: '#0b0705',
+      highlight: '#f0d4b0',
+      temperature: 'warm',
+    },
+  },
+  {
+    id: '05-iris',
+    name: 'Iris',
+    artist: 'Goo Goo Dolls',
+    album: 'Dizzy Up the Girl',
+    audioSrc: encodeURI('/music/audio/05-iris .mp3'),
+    coverSrc: encodeURI('/music/covers/05-iris-cover .png'),
+    defaultPalette: {
+      dominant: '#8b4668',
+      secondary: '#4b5a78',
+      accent: '#e04f8d',
+      darkBg: '#09060b',
+      highlight: '#e6bfd4',
+      temperature: 'warm',
+    },
+  },
+  {
+    id: '06-soldier-poet-king',
+    name: 'Soldier, Poet, King',
+    artist: 'The Oh Hellos',
+    album: 'Dear Wormwood',
+    audioSrc: encodeURI('/music/audio/06-soldier-poet-king .mp3'),
+    coverSrc: encodeURI('/music/covers/06-soldier-poet-king-cover .png'),
+    defaultPalette: {
+      dominant: '#748458',
+      secondary: '#7a3b42',
+      accent: '#9eb37c',
+      darkBg: '#070906',
+      highlight: '#d6dfc4',
+      temperature: 'neutral',
+    },
+  },
+];
